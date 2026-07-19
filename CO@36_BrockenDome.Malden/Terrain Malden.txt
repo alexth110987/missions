@@ -1,0 +1,47 @@
+Terrain: Malden
+Created by: SoKkada
+Faction: USMC
+Enemy: AAF
+Composition: Boterrised
+Time: 19:00
+Weather: lichting / overcast
+
+Required players: 9 - 11 with 1 pilot
+
+Session: Thursday / Sunday
+
+Weapons:
+
+HK416D10, 
+HK416D145 m320, 
+MAAWS, 
+MMG 01
+
+
+
+Air Assets:
+
+
+
+
+Mission Briefing
+
+The AAF has begun aggressive military operations against the island of Malden. We are the first response unit deployed to the area following a failed reconnaissance mission.
+
+Three helicopters were shot down during the operation. Their current status is unknown. Your mission is to move into the crash zones, locate any surviving crew members, and provide immediate assistance if possible.
+
+Intelligence reports confirm that the AAF has established a fortified base on the old military base with the ammunition bunkers. Enemy forces are using the location as a staging ground for ongoing operations across Malden.
+
+We have also received reports that a high-ranking enemy commander is operating from the old military base. Capturing or eliminating this target could severely disrupt AAF operations on the island.
+
+Recon reports confirm that one enemy helicopter is actively patrolling the island, while another remains on standby at the old military base.
+
+Expect hostile AAF patrols, limited intel, and heavy resistance in the area. Stay alert, secure the survivors, and gather any intelligence related to the enemy’s movements and intentions.
+
+Good luck out there, soldiers.
+
+Notes:
+
+Distroy all Task
+
+If only 1 pilot need to hef CAS + reinsert ent resuply
