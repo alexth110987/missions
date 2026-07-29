@@ -56,7 +56,7 @@ switch (_case) do {
 
 		0 spawn { sleep 15;
  		for "_i" from 1 to (random [5, 6, 8]) do {
-  		_randomTarget = selectRandom [Target_5, Target_6, Target_7];
+  		_randomTarget = selectRandom [Target_4, Target_5, Target_6];
 		
  		west reportRemoteTarget [_randomTarget, 5000];
  		VLS_2 confirmSensorTarget [west, true];
