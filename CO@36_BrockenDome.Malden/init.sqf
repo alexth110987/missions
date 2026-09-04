@@ -21,5 +21,7 @@ if(isServer) then {
 	[[DestroyObject_6]] spawn OKS_fnc_Destroy_Task;
 
 	[[DestroyObject_7]] spawn OKS_fnc_Destroy_Task;
+
+	[[DestroyObject_8]] spawn OKS_fnc_Destroy_Task;
 	
 };

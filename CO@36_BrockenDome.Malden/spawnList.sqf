@@ -72,6 +72,8 @@ switch (_case) do {
 
 	case 3: {
 
+		null = [AAA_6,east,false,750,true] spawn OKS_fnc_Ambient_AAA;
+
 		[ConvoySpawn_1,ConvoyWP_1,ConvoyEnd_1,east,[3,["UK3CB_AAF_O_BRDM2","UK3CB_AAF_O_Ural_Open","UK3CB_AAF_O_Ural_Open"],35,50,30],[true,6],[],false,false,["hunt"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
 		[[[[5591.21,11255.3,0.790741],281,"Auto",[[301,0]],"ftl"],[[5594.15,11251.6,0.722557],70,"Auto",[[301,0]],"r"]],[],[],east] call GW_Common_fnc_spawnGroup;
